@@ -128,6 +128,10 @@ function nonExpTrainingHtml(name) {
   <h3 style="margin:30px 0 10px;color:#c41d3d;font-size:13px;text-transform:uppercase;letter-spacing:.09em;font-weight:700">Your free training</h3>
   <p style="margin:0 0 14px">Before you start earning we put every new chatter through our in-house training program — <strong>completely free</strong>. It's the same program our top earners went through on their way to breaking $10k/month. You'll learn the psychology, scripting, workflow, and platform mechanics needed to perform at an elite level from day one.</p>
 
+  <h3 style="margin:30px 0 10px;color:#c41d3d;font-size:13px;text-transform:uppercase;letter-spacing:.09em;font-weight:700">Join the Chatstars community</h3>
+  <p style="margin:0 0 12px">Hop into our Telegram group — this is where all schedules, updates, and announcements happen:</p>
+  <p style="margin:0 0 14px"><a href="https://t.me/+WxTwnIPaAbk3Mzg1" style="color:#c41d3d;font-weight:600;text-decoration:none;border-bottom:1px dashed #c41d3d">→ t.me/+WxTwnIPaAbk3Mzg1</a></p>
+
   <h3 style="margin:30px 0 10px;color:#c41d3d;font-size:13px;text-transform:uppercase;letter-spacing:.09em;font-weight:700">Confirm your spot</h3>
   <p style="margin:0 0 14px">The next training cohort starts this week and <strong>seats are limited</strong>. Please confirm you'll attend so we can save yours:</p>
 
@@ -138,10 +142,6 @@ function nonExpTrainingHtml(name) {
     </a>
     <div style="text-align:center;font-size:12.5px;color:#8a8378;margin-top:8px">Takes 10 seconds · you can cancel any time</div>
   </div>
-
-  <h3 style="margin:30px 0 10px;color:#c41d3d;font-size:13px;text-transform:uppercase;letter-spacing:.09em;font-weight:700">Join the training Telegram</h3>
-  <p style="margin:0 0 12px">All schedules, materials, and live Q&amp;A happen here. Join now so you don't miss Day 1:</p>
-  <p style="margin:0 0 14px"><a href="https://t.me/+UwWcT3-MMVU1YzY1" style="color:#c41d3d;font-weight:600;text-decoration:none;border-bottom:1px dashed #c41d3d">→ t.me/+UwWcT3-MMVU1YzY1</a></p>
 
   <h3 style="margin:30px 0 10px;color:#c41d3d;font-size:13px;text-transform:uppercase;letter-spacing:.09em;font-weight:700">Questions before training?</h3>
   <p style="margin:0 0 6px">Reach our hiring managers directly on Telegram:</p>
